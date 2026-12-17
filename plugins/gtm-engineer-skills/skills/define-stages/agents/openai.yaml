@@ -1,0 +1,4 @@
+interface:
+  display_name: "Etapas e qualificação"
+  short_description: "Separe ciclo de vida e avanço de cada venda"
+  default_prompt: "Use $gtm-engineer-skills:define-stages para especificar as passagens de etapa e as exceções."

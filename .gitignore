@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+outputs/
+.env
+.env.*
+.scratch/
+*.xlsx
+*.csv
+*.tsv
+*.docx
+*.pdf

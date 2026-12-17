@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atribuição de receita"
+  short_description: "Selecione a análise adequada à decisão de investimento"
+  default_prompt: "Use $gtm-engineer-skills:plan-attribution para escolher uma análise de influência de campanhas."

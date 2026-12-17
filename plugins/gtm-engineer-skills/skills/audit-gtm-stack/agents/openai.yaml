@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sistemas de GTM"
+  short_description: "Localize a responsabilidade de cada ferramenta"
+  default_prompt: "Use $gtm-engineer-skills:audit-gtm-stack para localizar lacunas entre os sistemas da operação."

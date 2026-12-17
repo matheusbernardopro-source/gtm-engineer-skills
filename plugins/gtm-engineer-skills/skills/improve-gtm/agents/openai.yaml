@@ -1,0 +1,4 @@
+interface:
+  display_name: "Melhoria contínua"
+  short_description: "Teste uma mudança no gargalo de maior impacto"
+  default_prompt: "Use $gtm-engineer-skills:improve-gtm para desenhar e avaliar uma única intervenção."

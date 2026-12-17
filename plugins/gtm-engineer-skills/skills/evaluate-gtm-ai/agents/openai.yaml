@@ -1,0 +1,4 @@
+interface:
+  display_name: "IA na operação de GTM"
+  short_description: "Delimite o uso de IA e a responsabilidade humana"
+  default_prompt: "Use $gtm-engineer-skills:evaluate-gtm-ai para avaliar o uso de IA na qualificação de leads."

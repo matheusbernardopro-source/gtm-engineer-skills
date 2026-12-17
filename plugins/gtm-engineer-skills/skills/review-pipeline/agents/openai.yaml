@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pipeline e previsão"
+  short_description: "Avalie evidências, riscos e previsão do período"
+  default_prompt: "Use $gtm-engineer-skills:review-pipeline para revisar a carteira e separar os riscos da previsão."

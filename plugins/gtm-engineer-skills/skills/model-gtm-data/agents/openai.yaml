@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modelo de dados de GTM"
+  short_description: "Defina chaves, vínculos, campos e fontes oficiais"
+  default_prompt: "Use $gtm-engineer-skills:model-gtm-data para auditar a integridade dos registros do CRM."

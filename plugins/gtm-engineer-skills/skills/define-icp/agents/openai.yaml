@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perfil de cliente ideal"
+  short_description: "Defina o ICP por perfil, estrutura e momento"
+  default_prompt: "Use $gtm-engineer-skills:define-icp para documentar nosso ICP com evidências."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Entrada de GTM"
+  short_description: "Escolha uma ficha pelo primeiro gargalo demonstrável"
+  default_prompt: "Use $gtm-engineer-skills:ask-gtm para identificar por onde começar em GTM."

@@ -1,0 +1,18 @@
+{
+  "name": "gtm-engineer-skills",
+  "version": "1.0.0",
+  "description": "Engenharia de GTM em português com diagnóstico, oito fichas de trabalho, governança e melhoria contínua.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "gtm-engineer-skills",
+    "shortDescription": "Diagnóstico e operação de GTM em português",
+    "longDescription": "Engenharia de GTM em português com diagnóstico, oito fichas de trabalho, governança e melhoria contínua. Adaptação independente do livro The GTM Engineering Playbook, de Nirmal Shah. Comece por ask-gtm ou escolha uma especialidade.",
+    "category": "Productivity",
+    "brandColor": "#12635D",
+    "defaultPrompt": [
+      "Use $gtm-engineer-skills:ask-gtm para me orientar sobre qual ficha usar.",
+      "Use $gtm-engineer-skills:map-gtm para mapear o sistema que temos hoje.",
+      "Use $gtm-engineer-skills:review-pipeline para revisar a previsão com evidências."
+    ]
+  }
+}

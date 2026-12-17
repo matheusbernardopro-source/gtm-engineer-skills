@@ -1,0 +1,4 @@
+interface:
+  display_name: "Glossário de GTM"
+  short_description: "Alinhe termos e critérios com exemplos observáveis"
+  default_prompt: "Use $gtm-engineer-skills:gtm-glossary para alinhar o significado de dois termos do funil."

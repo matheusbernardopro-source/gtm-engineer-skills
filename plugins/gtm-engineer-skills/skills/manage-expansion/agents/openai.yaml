@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retenção e expansão"
+  short_description: "Acompanhe ativação, saúde, expansão e renovação"
+  default_prompt: "Use $gtm-engineer-skills:manage-expansion para mapear o tempo até o valor e o risco da carteira."

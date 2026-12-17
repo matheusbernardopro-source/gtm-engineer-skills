@@ -1,0 +1,4 @@
+interface:
+  display_name: "Governança de GTM"
+  short_description: "Documente uma mudança, seu teste e a reversão"
+  default_prompt: "Use $gtm-engineer-skills:govern-gtm para especificar uma mudança e seu plano de reversão."

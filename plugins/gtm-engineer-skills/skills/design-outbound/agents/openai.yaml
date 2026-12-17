@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prospecção outbound"
+  short_description: "Priorize contas e teste sequências por grupo"
+  default_prompt: "Use $gtm-engineer-skills:design-outbound para organizar contas, personas e sinais de resposta."

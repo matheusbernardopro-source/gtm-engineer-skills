@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operação inbound"
+  short_description: "Verifique da captura à primeira conversa útil"
+  default_prompt: "Use $gtm-engineer-skills:design-inbound para revisar o atendimento aos pedidos de demonstração."

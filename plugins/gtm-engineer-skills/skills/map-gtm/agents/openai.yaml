@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mapa do sistema de GTM"
+  short_description: "Desenhe o sistema atual e localize uma falha"
+  default_prompt: "Use $gtm-engineer-skills:map-gtm para mapear o caminho de um lead real."
